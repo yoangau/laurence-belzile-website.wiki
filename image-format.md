@@ -1,14 +1,16 @@
 # image wide (pixels)
 
-small format on wall (vertical): 450
+small format (4 x 6) on wall (vertical): 450
+
+small format (9x12) on wall (vertical): 500
 
 close-up big format (vertical): 500
 
-small format on wall (horizontal): 600
+small format (4 x 6) on wall (horizontal): 600
 
-medium format on wall (vertical): 600
+medium format (24 x 36) on wall (vertical): 600
 
-close up medium format (horizontal): 600
+close up medium format (24 x 36) (horizontal): 600
 
 Close-up big format (horizontal): 750
 
