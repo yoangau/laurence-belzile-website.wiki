@@ -6,7 +6,7 @@ small format on wall (horizontal): 600
 
 Close-up (horizontal): 750
 
-room view (horizontal): 800
+room view (horizontal)/ bigest: 800
 
 
 
