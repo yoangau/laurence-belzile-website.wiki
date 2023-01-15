@@ -1,5 +1,12 @@
-image wide
+image wide (pixels)
 
-room view: 800
-Close-up horizontal: 750
-small format on wall: 450
+small format on wall (vertical): 450
+
+small format on wall (horizontal): 600
+
+Close-up (horizontal): 750
+
+room view (horizontal): 800
+
+
+
