@@ -1,4 +1,4 @@
-image wide (pixels)
+# image wide (pixels)
 
 small format on wall (vertical): 450
 
