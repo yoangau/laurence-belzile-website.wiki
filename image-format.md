@@ -4,7 +4,7 @@ small format (4 x 6) on wall (vertical): 450
 
 small format (9x12) on wall (vertical): 500
 
-close-up big format (vertical): 500
+close-up big format (vertical)/ small-medium (12 x 12) on wall (vertical): 500
 
 small format (4 x 6) on wall (horizontal): 600
 
