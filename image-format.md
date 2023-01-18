@@ -16,6 +16,8 @@ big format (36 x 48) on wall (vertical): 730
 
 Close-up big format (horizontal): 750
 
+room view (vertical): 800
+
 room view (horizontal)/ bigest: 1000
 
 
