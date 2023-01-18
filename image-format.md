@@ -14,7 +14,7 @@ close up medium format (24 x 36) (horizontal): 600
 
 Close-up big format (horizontal): 750
 
-room view (horizontal)/ bigest: 800
+room view (horizontal)/ bigest: 1000
 
 
 
