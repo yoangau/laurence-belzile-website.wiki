@@ -12,6 +12,8 @@ medium format (24 x 36) on wall (vertical): 600
 
 close up medium format (24 x 36) (horizontal): 600
 
+big format (36 x 48) on wall (vertical): 730
+
 Close-up big format (horizontal): 750
 
 room view (horizontal)/ bigest: 1000
