@@ -6,6 +6,8 @@ small format (9x12) on wall (vertical): 500
 
 close-up big format (vertical)/ small-medium (12 x 12) on wall (vertical): 500
 
+mediumish format (16 x 20) on wall (vertical): 550
+
 small format (4 x 6) on wall (horizontal): 600
 
 medium format (24 x 36) on wall (vertical): 600
