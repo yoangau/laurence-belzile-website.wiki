@@ -18,7 +18,7 @@ smallish format (8 x 10) on wall (horizontal): 660
 
 big format (36 x 48) on wall (vertical): 730
 
-Close-up big format (horizontal): 750
+Close-up big format (horizontal)/ medium format on wall (horizontal): 750
 
 big format (48 x 48) on wall (vertical): 770
 
