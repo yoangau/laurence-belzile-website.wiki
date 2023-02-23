@@ -2,6 +2,8 @@
 
 small format (4 x 6) on wall (vertical): 30%
 
+small format (6 x 10) on wall (vertical): 40%
+
 small format (9x12) on wall (vertical): 45%
 
 close-up big format (vertical)/ small-medium (12 x 12) on wall (vertical): 45%
