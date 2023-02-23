@@ -12,7 +12,7 @@ small format (4 x 6) on wall (horizontal): 50%
 
 medium format (24 x 36) on wall (vertical): 60%
 
-close up medium format (24 x 36) (horizontal): 600
+close up medium format (24 x 36) (horizontal): 60%
 
 smallish format (8 x 10) on wall (horizontal): 65%
 
