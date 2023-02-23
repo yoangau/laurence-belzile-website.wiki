@@ -14,6 +14,8 @@ medium format (24 x 36) on wall (vertical): 60%
 
 close up medium format (24 x 36) (horizontal): 60%
 
+medium format (30 x 40) (vertical) : 65%
+
 smallish format (8 x 10) on wall (horizontal): 65%
 
 big format (24 x 60) on wall (vertical)/ same format close up (horizontal): 70%
