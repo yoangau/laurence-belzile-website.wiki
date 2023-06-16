@@ -12,6 +12,8 @@ mediumish format (16 x 20) on wall (vertical): 60%
 
 small format (4 x 6) on wall (horizontal): 50%
 
+14 x 17 vertical: 55%
+
 medium format (24 x 36) on wall (vertical): 60%
 
 close up medium format (24 x 36) (horizontal): 60%
