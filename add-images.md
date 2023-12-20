@@ -9,7 +9,7 @@ pour chaque image:
        *  "additional-images": [
             {
                 "src": "LB00184.jpg",
-                "photo-credit": "photo-credit-0" _**(0:laurence, 1:champagne, 2:débora)**_
+                "photo-credit": "photo-credit-0"      (0:laurence, 1:champagne, 2:débora)
             },
             {
                 "src": "LB00185.jpg",
@@ -32,7 +32,7 @@ pour chaque image:
 
         * "price": 1166,
 
-        * "buy-ref": "mailto:laurence.belzile.arts@gmail.com", **_ou l'adresse de champagne et paradis_**
+        * "buy-ref": "mailto:laurence.belzile.arts@gmail.com",     (ou l'adresse de champagne et paradis)
 
         * "expo-only": false,
 
@@ -40,5 +40,5 @@ pour chaque image:
 
         * "photo-credit": "photo-credit-0",
 
-        * "width": "60%" _**voir le wiki**_
+        * "width": "60%"       (voir le wiki)
     }, 
