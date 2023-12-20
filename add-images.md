@@ -2,11 +2,11 @@ les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dan
 
 pour chaque image:
     {
-        "id": "LB00183",
+       *  "id": "LB00183",
 
-        "src": "LB00183.jpg",
+       *  "src": "LB00183.jpg",
 
-        "additional-images": [
+       *  "additional-images": [
             {
                 "src": "LB00184.jpg",
                 "photo-credit": "photo-credit-0" _**(0:laurence, 1:champagne, 2:débora)**_
@@ -17,28 +17,28 @@ pour chaque image:
             }
         ],
 
-        "available": true,
+       *  "available": true,
 
-        "title": "@@untitled", _**ou sinon le titre de l'oeuvre**_
+        * "title": "@@untitled", _**ou sinon le titre de l'oeuvre**_
 
-        "dimension": "24\" x 36\"",
+        * "dimension": "24\" x 36\"",
 
-        "technique": [
+        * "technique": [
             "acrylic",
             "on-canvas"
         ],
 
-        "year": 2023,
+        * "year": 2023,
 
-        "price": 1166,
+        * "price": 1166,
 
-        "buy-ref": "mailto:laurence.belzile.arts@gmail.com", **_ou l'adresse de champagne et paradis_**
+        * "buy-ref": "mailto:laurence.belzile.arts@gmail.com", **_ou l'adresse de champagne et paradis_**
 
-        "expo-only": false,
+        * "expo-only": false,
 
-        "expo": null,
+        * "expo": null,
 
-        "photo-credit": "photo-credit-0",
+        * "photo-credit": "photo-credit-0",
 
-        "width": "60%" _**voir le wiki**_
+        * "width": "60%" _**voir le wiki**_
     }, 
