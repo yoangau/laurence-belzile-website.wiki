@@ -19,7 +19,7 @@ pour chaque image:
 
        *  "available": true,
 
-        * "title": "@@untitled", _**ou sinon le titre de l'oeuvre**_
+        * "title": "@@untitled",      (ou sinon le titre de l'oeuvre)
 
         * "dimension": "24\" x 36\"",
 
