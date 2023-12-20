@@ -12,7 +12,7 @@ small format (4 x 6) on wall (horizontal): 50%
 
 14 x 17 vertical: 55%
 
-medium format (24 x 36) on wall (vertical): 60%
+medium format (24 x 36) on wall (vertical): 65%
 
 medium format (30 x 40) (vertical) : 65%
 
