@@ -1,0 +1,31 @@
+les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dans la liste de project. dans le terminal inscire python compress.py
+
+pour chaque image:
+    {
+        "id": "LB00183",
+        "src": "LB00183.jpg",
+        "additional-images": [
+            {
+                "src": "LB00184.jpg",
+                "photo-credit": "photo-credit-0" _**(0:laurence, 1:champagne, 2:débora)**_
+            },
+            {
+                "src": "LB00185.jpg",
+                "photo-credit": "photo-credit-0"
+            }
+        ],
+        "available": true,
+        "title": "@@untitled", _**ou sinon le titre de l'oeuvre**_
+        "dimension": "24\" x 36\"",
+        "technique": [
+            "acrylic",
+            "on-canvas"
+        ],
+        "year": 2023,
+        "price": 1166,
+        "buy-ref": "mailto:laurence.belzile.arts@gmail.com", **_ou l'adresse de champagne et paradis_**
+        "expo-only": false,
+        "expo": null,
+        "photo-credit": "photo-credit-0",
+        "width": "60%" _**voir le wiki**_
+    }, 
