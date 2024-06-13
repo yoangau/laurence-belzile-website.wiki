@@ -22,6 +22,7 @@ big format (24 x 60) on wall (vertical)/ same format close up (horizontal): 70%
 
 big format (36 x 48) on wall (vertical): 80%
 
+big format (36 x 48)  (vertical): 60%
 
 big format (48 x 48) on wall (vertical): 85%
 
