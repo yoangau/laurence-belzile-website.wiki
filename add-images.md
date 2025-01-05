@@ -1,6 +1,7 @@
-les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dans la liste de project. dans le terminal inscire python compress.py
+les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dans la liste de project. dans le terminal inscire `python compress.py`
 
 pour chaque image:
+```json
     {
        *  "id": "LB00183",
 
@@ -42,3 +43,4 @@ pour chaque image:
 
         * "width": "60%"       (voir le wiki)
     }, 
+```
