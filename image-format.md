@@ -12,7 +12,7 @@ small format (4 x 6) on wall (horizontal): 50%
 
 14 x 17 vertical: 55%
 
-medium format (24 x 36) on wall (vertical): 65%
+medium format (24 x 36) on wall (vertical): 65% (mettre 70%, à changer)
 
 medium format (30 x 40) (vertical) : 65%
 
@@ -20,15 +20,15 @@ smallish format (8 x 10) on wall (horizontal): 65%
 
 big format (24 x 60) on wall (vertical)/ same format close up (horizontal): 70%
 
-big format (36 x 48) on wall (vertical): 80%
+big format (36 x 48) on wall (vertical): 80% (mettre 90%, à changer)
 
-big format (36 x 48)  (vertical): 60%
+big format (36 x 48)  (vertical): 85% (à verifier que cest bien ca aussi)
 
 big format (48 x 48) on wall (vertical): 85%
 
 room view (vertical): 85%
 
-room view (horizontal)/ bigest: 100%
+room view (horizontal)/ bigest format (54 x 76): 100%
 
 
 
