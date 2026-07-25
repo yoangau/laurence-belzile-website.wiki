@@ -1,8 +1,13 @@
 les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dans la liste de project. dans le terminal inscire 
 
 - Pour initializer un nouveau repo (faire une fois sur un nouveau ordi):
-  - `pip3 install -r image_processing/requirements.txt `
-- `python3 image_processing/compress.py`
+```sh
+pip3 install -r image_processing/requirements.txt
+```
+
+```sh
+python3 image_processing/compress.py
+```
 
 pour chaque image:
  ```json
