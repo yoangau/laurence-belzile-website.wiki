@@ -2,6 +2,9 @@ les images doivent être 1000x1500 pixels 300 dpi. Pour les ajouter les drag dan
 
 - Pour initializer un nouveau repo (faire une fois sur un nouveau ordi):
 ```sh
+python3 -m venv venv
+source venv/bin/activate
+# Verify the command line starts with `(venv)`
 pip3 install -r image_processing/requirements.txt
 ```
 
